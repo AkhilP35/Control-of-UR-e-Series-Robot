@@ -1,3 +1,5 @@
+#NEED for use of the Robotiq Hand-E gripper
+
 def gripper():
 #aliases for the gripper variable names
   ACT = 1
